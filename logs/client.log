@@ -1,0 +1,5 @@
+2026-01-26 11:52:24,738 - DEBUG - Configuration loaded: {'filepath': 'data/200k.txt', 'max_payload_size': 1024, 'max_connections': 100, 'port': 8080, 'host': '127.0.0.1', 'reread_on_query': False, 'ssl_enabled': True, 'ssl_method': 'TLS', 'cert_file': 'C:\\Users\\HP\\PycharmProjects\\TCP\\TCP\\certs\\cert.pem', 'key_file': 'C:\\Users\\HP\\PycharmProjects\\TCP\\TCP\\certs\\key.pem', 'algorithm': 'naive'}
+2026-01-26 11:52:24,815 - DEBUG - Connected to server!
+2026-01-26 11:52:24,815 - DEBUG - Sent: 'String'
+2026-01-26 11:52:24,819 - DEBUG - Server says: STRING NOT FOUND
+

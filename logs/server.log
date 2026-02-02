@@ -1,0 +1,11 @@
+2026-01-26 11:52:12,337 - DEBUG - Configuration loaded: {'filepath': 'data/200k.txt', 'max_payload_size': 1024, 'max_connections': 100, 'port': 8080, 'host': '127.0.0.1', 'reread_on_query': False, 'ssl_enabled': True, 'ssl_method': 'TLS', 'cert_file': 'C:\\Users\\HP\\PycharmProjects\\TCP\\TCP\\certs\\cert.pem', 'key_file': 'C:\\Users\\HP\\PycharmProjects\\TCP\\TCP\\certs\\key.pem', 'algorithm': 'naive'}
+2026-01-26 11:52:12,338 - DEBUG - Server started on 127.0.0.1:8080
+2026-01-26 11:52:12,347 - DEBUG - Starting new HTTPS connection (1): tests.quantitative-analysis.com:443
+2026-01-26 11:52:14,555 - DEBUG - https://tests.quantitative-analysis.com:443 "GET /200k.txt HTTP/1.1" 200 5626620
+2026-01-26 11:52:16,625 - INFO - File preloaded into memory
+2026-01-26 11:52:16,625 - DEBUG - Server is starting on 127.0.0.1:8080
+2026-01-26 11:52:16,633 - INFO - SSL is enabled for the server
+2026-01-26 11:52:24,815 - DEBUG - Connection from ('127.0.0.1', 61699)
+2026-01-26 11:52:24,817 - DEBUG - Received: 'String' from ('127.0.0.1', 61699)
+2026-01-26 11:52:24,819 - INFO - Search duration: 2.00 ms
+2026-01-26 11:52:24,822 - DEBUG - Closed connection from ('127.0.0.1', 61699)

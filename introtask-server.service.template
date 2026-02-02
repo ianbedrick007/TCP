@@ -1,0 +1,14 @@
+[Unit]
+Description=Algorithmic Sciences Intro Task Server
+After=network.target
+
+[Service]
+User=__USER__
+WorkingDirectory=__PATH__
+ExecStart=__PATH__/venv/bin/python -m src.server
+
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
